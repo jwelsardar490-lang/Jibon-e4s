@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090909"><title>CANDLE HACK</title>
+  <link rel="icon" href="assets/candle-hack-logo.jpg"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="ch-app" aria-label="Candle Hack visual demo">
+    <button class="close" id="closeApp" aria-label="Close CANDLE HACK">×</button>
+    <section class="bottom-dock" id="bottomDock">
+      <div class="brand"><img src="assets/candle-hack-logo.jpg" alt="CANDLE HACK"><span>CANDLE <b>HACK</b></span></div>
+      <div class="dock-label">SELECT TIMEFRAME</div>
+      <div class="timeframes" id="timeframes" role="group" aria-label="Select timeframe">
+        <button data-time="5s" class="active">5s</button><button data-time="10s">10s</button><button data-time="15s">15s</button><button data-time="30s">30s</button><button data-time="1m">1m</button>
+      </div>
+      <button class="bot-button" id="openBot"><span class="pulse"></span> AI HACK <small>OPEN SCANNER</small></button>
+      <div class="dock-status" id="dockStatus">READY · VISUAL DEMO</div>
+    </section>
+    <section class="scanner hidden" id="scanner" aria-live="polite">
+      <header class="scanner-head"><div><small>CANDLE HACK / VISUAL ENGINE</small><h1>SCANNING DASHBOARD</h1></div><button id="minimize" aria-label="Minimize dashboard">−</button></header>
+      <div class="scan-meta"><span>TIMEFRAME <b id="chosenTime">5s</b></span><span class="live"><i></i> SYSTEM READY</span></div>
+      <div class="candles" aria-label="Decorative red green red candles"><div class="candle red"><i></i><b></b></div><div class="candle green"><i></i><b></b></div><div class="candle red"><i></i><b></b></div></div>
+      <div class="radar-wrap"><div class="radar"><div class="radar-grid"></div><div class="radar-sweep"></div><div class="radar-core">CH</div><span class="radar-dot d1"></span><span class="radar-dot d2"></span><span class="radar-dot d3"></span></div><div class="radar-caption">VISUAL PATTERN SCAN</div></div>
+      <div class="progress-track"><div id="progressBar"></div></div><div class="scan-status" id="scanStatus">READY TO SCAN · 0%</div>
+      <div class="scanner-actions"><button id="startScan" class="start">START SCAN</button><button id="cancelScan" class="cancel" disabled>CANCEL</button></div>
+      <p class="disclaimer">VISUAL DEMONSTRATION ONLY · NOT A MARKET SIGNAL</p>
+    </section>
+    <section class="indicator hidden" id="indicator" aria-live="polite"><div class="indicator-ring"><div class="direction-arrow" id="directionArrow">↑</div></div><div class="indicator-title">VISUAL SEQUENCE COMPLETE</div><div class="indicator-time" id="indicatorTime">DISPLAY 5s</div><div class="indicator-count" id="indicatorCount">05</div><button id="again">SCAN AGAIN</button></section>
+  </main>
+  <script src="app.js"></script>
+</body></html>
